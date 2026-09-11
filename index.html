@@ -161,7 +161,8 @@
         h2 { display: flex; align-items: center; gap: 0.75rem; margin: 0 0 1.25rem; color: var(--heading); font-size: clamp(1.4rem, 3vw, 2rem); letter-spacing: -0.04em; }
         h2::before { content: ""; width: 11px; height: 32px; border-radius: 999px; background: linear-gradient(180deg, var(--primary), var(--primary-2)); }
         .about-text, .education-item .description, .project-card p { margin: 0; color: var(--muted); }
-        .education-item, .project-card { padding: 1.2rem; border: 1px solid var(--border); border-radius: 20px; background: rgba(255,255,255,0.62); }
+        .education-item, .project-card { padding: 1.2rem; border: 1px solid var(--border); border-radius: 20px; background: rgba(255,255,255,0.62); margin-bottom: 1rem;}
+        .education-item:last-child, .project-card:last-child { margin-bottom: 0; }
         .education-item h3, .project-card h3 { margin: 0 0 0.4rem; color: var(--heading); font-size: 1.14rem; }
         .education-item .institution { margin: 0 0 0.8rem; color: var(--primary); font-weight: 800; }
 
@@ -318,6 +319,12 @@
                 <section id="projects">
                     <h2 data-i18n="proj_title">Proyek Saya</h2>
                     <article class="project-card">
+                        <h3 data-i18n="proj2_title">InventoryPro (Sistem Gudang & Stok)</h3>
+                        <p data-i18n="proj2_desc">Sistem manajemen inventaris berbasis Mobile dan Web yang dirancang khusus untuk mengelola stok bahan makanan restoran. Proyek perangkat lunak ini difokuskan pada implementasi logika bisnis dan perancangan arsitektur database yang solid tanpa ketergantungan pada perangkat keras.</p>
+                        <div class="tech-stack" aria-label="Teknologi proyek"><span>Flutter</span><span>Firebase Firestore</span><span>Firebase Auth</span></div>
+                        <a href="https://github.com/RhonniIramaNoorhuda/InventoryPro" target="_blank" rel="noopener noreferrer" class="project-link" data-i18n="proj2_link">Lihat Repositori GitHub <i class="fas fa-arrow-right"></i></a>
+                    </article>
+                    <article class="project-card">
                         <h3 data-i18n="proj1_title">Sistem Manajemen Pemesanan Parkir Motor</h3>
                         <p data-i18n="proj1_desc">Aplikasi mobile terintegrasi IoT untuk otomatisasi reservasi dan akses gerbang parkir di area Landmark Tower Universitas Telkom. Sistem ini memungkinkan kontrol gerbang secara real-time melalui komunikasi antara aplikasi dan mikrokontroler.</p>
                         <div class="tech-stack" aria-label="Teknologi proyek"><span>Flutter</span><span>NodeMCU ESP8266</span><span>RFID MFRC-522</span><span>Servo SG-90</span></div>
@@ -365,14 +372,20 @@
                 hero_badge: "Mobile, Web & IoT Developer", header_subtitle: "S1 Teknik Komputer | Mobile & Web Developer", view_projects: "<i class='fas fa-layer-group'></i> Lihat Proyek", status_title: "Siap berkolaborasi", status_desc: "Flutter &bull; Firebase &bull; IoT",
                 about_title: "Tentang Saya", about_desc: "Saya adalah seorang pengembang perangkat lunak yang berfokus pada pembuatan aplikasi lintas platform (Mobile & Web) menggunakan <strong>Flutter</strong> dan <strong>Firebase</strong>. Saya memiliki pengalaman kuat dalam merancang arsitektur database, membangun logika bisnis yang efisien, serta mengintegrasikan sistem perangkat lunak dengan infrastruktur perangkat keras IoT.", download_cv: "<i class='fas fa-file-pdf'></i> Download CV",
                 edu_title: "Pendidikan", edu_degree: "Sarjana Teknik (S1) Teknik Komputer", edu_uni: "Universitas Telkom", edu_desc: "Berfokus pada integrasi antara rekayasa perangkat lunak dan sistem perangkat keras. Selama masa studi, saya mendalami pengembangan aplikasi mobile dan web, serta mengimplementasikan teknologi Internet of Things (IoT) untuk solusi otomatisasi dunia nyata.",
-                skills_title: "Keahlian", proj_title: "Proyek Saya", proj1_title: "Sistem Manajemen Pemesanan Parkir Motor", proj1_desc: "Aplikasi mobile terintegrasi IoT untuk otomatisasi reservasi dan akses gerbang parkir di area Landmark Tower Universitas Telkom. Sistem ini memungkinkan kontrol gerbang secara real-time melalui komunikasi antara aplikasi dan mikrokontroler.", proj1_link: "Lihat Repositori GitHub <i class='fas fa-arrow-right'></i>", contact_title: "Kontak & Profil"
+                skills_title: "Keahlian", proj_title: "Proyek Saya", 
+                proj2_title: "InventoryPro (Sistem Gudang & Stok)", proj2_desc: "Sistem manajemen inventaris berbasis Mobile dan Web yang dirancang khusus untuk mengelola stok bahan makanan restoran. Proyek perangkat lunak ini difokuskan pada implementasi logika bisnis dan perancangan arsitektur database yang solid tanpa ketergantungan pada perangkat keras.", proj2_link: "Lihat Repositori GitHub <i class='fas fa-arrow-right'></i>",
+                proj1_title: "Sistem Manajemen Pemesanan Parkir Motor", proj1_desc: "Aplikasi mobile terintegrasi IoT untuk otomatisasi reservasi dan akses gerbang parkir di area Landmark Tower Universitas Telkom. Sistem ini memungkinkan kontrol gerbang secara real-time melalui komunikasi antara aplikasi dan mikrokontroler.", proj1_link: "Lihat Repositori GitHub <i class='fas fa-arrow-right'></i>", 
+                contact_title: "Kontak & Profil"
             },
             en: {
                 nav_about: "About", nav_education: "Education", nav_skills: "Skills", nav_projects: "Projects", nav_contact: "Contact",
                 hero_badge: "Mobile, Web & IoT Developer", header_subtitle: "Bachelor's Degree in Computer Engineering | Mobile & Web Developer", view_projects: "<i class='fas fa-layer-group'></i> View Projects", status_title: "Available for Collaboration", status_desc: "Flutter &bull; Firebase &bull; IoT",
                 about_title: "About Me", about_desc: "I am a software developer who focuses on building cross-platform applications (Mobile & Web) using <strong>Flutter</strong> and <strong>Firebase</strong>. I have strong experience in designing database architectures, building efficient business logic, and integrating software systems with IoT hardware infrastructure.", download_cv: "<i class='fas fa-file-pdf'></i> Download CV",
                 edu_title: "Education", edu_degree: "Bachelor's Degree in Computer Engineering", edu_uni: "Telkom University", edu_desc: "Focused on the integration of software engineering and hardware systems. During my studies, I explored mobile and web application development and implemented Internet of Things (IoT) technologies for real-world automation solutions.",
-                skills_title: "Skills", proj_title: "My Projects", proj1_title: "Motorcycle Parking Booking Management System", proj1_desc: "An IoT-integrated mobile application for automated reservations and parking gate access in the Landmark Tower area of Telkom University. This system enables real-time gate control through communication between the application and microcontrollers.", proj1_link: "View GitHub Repository <i class='fas fa-arrow-right'></i>", contact_title: "Contact & Profile"
+                skills_title: "Skills", proj_title: "My Projects", 
+                proj2_title: "InventoryPro (Warehouse & Stock System)", proj2_desc: "A Mobile and Web-based inventory management system designed specifically for managing restaurant food stocks. This software project focuses on implementing business logic and designing a solid database architecture without hardware dependencies.", proj2_link: "View GitHub Repository <i class='fas fa-arrow-right'></i>",
+                proj1_title: "Motorcycle Parking Booking Management System", proj1_desc: "An IoT-integrated mobile application for automated reservations and parking gate access in the Landmark Tower area of Telkom University. This system enables real-time gate control through communication between the application and microcontrollers.", proj1_link: "View GitHub Repository <i class='fas fa-arrow-right'></i>", 
+                contact_title: "Contact & Profile"
             }
         };
         let currentLang = localStorage.getItem('language') || 'id';
@@ -388,7 +401,6 @@
         if (window.location.hash) {
             history.replaceState(null, '', window.location.pathname);
         }
-
 
         const revealTargets = document.querySelectorAll('.hero, section, .skill-icon, .project-card, .contact-list p');
         revealTargets.forEach((element, index) => {
