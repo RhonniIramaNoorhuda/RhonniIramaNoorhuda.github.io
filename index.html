@@ -4,9 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portofolio | Rhonni Irama Noorhuda</title>
-    <meta name="description" content="Portofolio Rhonni Irama Noorhuda, Mobile & Web Developer dengan fokus Flutter, Firebase, dan IoT.">
+    <meta name="description" content="Portofolio Rhonni Irama Noorhuda, lulusan Teknik Komputer Universitas Telkom dengan pengalaman IT Support dan pengembangan aplikasi.">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
     <style>
         :root {
             --bg: #f7f9fc;
@@ -251,90 +250,109 @@
             .floating-actions { right: 16px; bottom: 16px; }
             .theme-toggle-btn, .lang-toggle-btn { width: 48px; height: 48px; border-radius: 16px; }
         }
+    
+        :root { --muted:#505e74 }
+        html { scroll-padding-top:110px }
+        .btn-primary,.btn-download { background:linear-gradient(110deg,#1d4ed8,#087592) }
+        .nav-links a { padding-inline:.62rem }
+        #menu { display:none; border:1px solid var(--border); border-radius:14px; color:var(--heading); background:transparent; padding:9px; font-size:19px; cursor:pointer }
+        .profile-pic { background:linear-gradient(145deg,#102343,#136fa2); color:white }
+        .initials { display:grid; place-items:center; font-size:3rem; font-weight:800 }
+        .profile-card { animation:none }
+        .status-card { width:auto; max-width:95%; padding:.85rem 1rem }
+        .status-card strong { display:inline }
+        .project-card p,.about-text { line-height:1.65 }
+        .skill-icon { align-items:flex-start; gap:.65rem; font-size:.98rem }
+        .skill-icon i { color:var(--primary); font-size:1.1rem; margin-top:.23rem }
+        .skill-icon small { display:block; font-weight:400; font-size:.91rem; color:var(--muted); margin-top:.35rem }
+        .skill-icon::after { display:none }
+        .section-grid { grid-template-columns: .88fr 1.12fr }
+        #experience li { color:var(--muted); margin-top:.6rem }
+        #experience ul { padding-left:1.1rem; margin-bottom:0 }
+        #experience li::marker { color:var(--primary) }
+        .section-grid>div,.hero-grid>div,.contact-list a { min-width:0 }
+        .contact-list a { overflow-wrap:anywhere }
+        .nav,.floating-actions { z-index:1000 }
+        .theme-toggle-btn { font-family:system-ui }
+        @media(max-width:960px){
+            #menu { display:block }
+            .nav-links { display:none; position:absolute; inset:calc(100% + 6px) 0 auto; background:var(--bg); padding:1rem; border-radius:20px; box-shadow:var(--shadow) }
+            .nav-links.open { display:grid; grid-template-columns:1fr 1fr }
+            .section-grid { display:block }
+            .profile-card { justify-self:center }
+            .brand { font-size:clamp(.78rem,3.7vw,1rem) }
+            .nav { padding:.65rem }
+            .hero h1 { font-size:clamp(2rem,9vw,4rem) }
+            .floating-actions { bottom:10px; display:flex; flex-direction:row; right:12px }
+            .container { margin-top:1.5rem }
+            footer { padding-bottom:6rem }
+        }
+        @media(max-width:480px){ .hero { padding:1.2rem } .status-card { bottom:0; font-size:.82rem } }
     </style>
 </head>
 <body>
     <nav class="nav" aria-label="Navigasi utama">
         <a href="#top" class="brand" aria-label="Rhonni Irama Noorhuda"><span class="brand-mark">R</span><span>Rhonni Irama Noorhuda</span></a>
-        <div class="nav-links">
-            <a href="#about" data-i18n="nav_about">Tentang</a>
-            <a href="#education" data-i18n="nav_education">Pendidikan</a>
-            <a href="#skills" data-i18n="nav_skills">Keahlian</a>
-            <a href="#projects" data-i18n="nav_projects">Proyek</a>
-            <a href="#contact" data-i18n="nav_contact">Kontak</a>
+        <button id="menu" aria-controls="links" aria-expanded="false" aria-label="Menu">☰</button>
+        <div class="nav-links" id="links">
+            <a href="#about"><span data-en="About">Tentang</span></a>
+            <a href="#experience"><span data-en="Experience">Pengalaman</span></a>
+            <a href="#education"><span data-en="Education">Pendidikan</span></a>
+            <a href="#skills"><span data-en="Skills">Keahlian</span></a>
+            <a href="#projects"><span data-en="Projects">Proyek</span></a>
+            <a href="#contact"><span data-en="Contact">Kontak</span></a>
         </div>
     </nav>
 
     <div class="floating-actions">
         <button class="lang-toggle-btn" id="langToggle" aria-label="Toggle Language">EN</button>
-        <button class="theme-toggle-btn" id="themeToggle" aria-label="Toggle Dark Mode"><i class="fas fa-moon"></i></button>
+        <button class="theme-toggle-btn" id="themeToggle" aria-label="Toggle Dark Mode">☾</button>
     </div>
 
     <header class="hero" id="top">
         <div class="hero-grid">
             <div>
-                <p class="eyebrow"><i class="fas fa-code"></i> <span data-i18n="hero_badge">Mobile, Web & IoT Developer</span></p>
+                <p class="eyebrow"><i class="fas fa-graduation-cap"></i> <span data-en="Computer Engineering Graduate">Lulusan Teknik Komputer</span></p>
                 <h1>Rhonni Irama <span class="gradient-text">Noorhuda</span></h1>
-                <p class="hero-subtitle" data-i18n="header_subtitle">S1 Teknik Komputer | Mobile & Web Developer</p>
+                <p class="hero-subtitle"><span data-en="IT Support and Application Development">IT Support dan Pengembangan Aplikasi</span></p>
                 <div class="hero-actions">
-                    <a href="#projects" class="btn btn-primary" data-i18n="view_projects"><i class="fas fa-layer-group"></i> Lihat Proyek</a>
-                    <a href="CV_Rhonni_Irama_Noorhuda.pdf" download class="btn btn-download" data-i18n="download_cv"><i class="fas fa-file-pdf"></i> Download CV</a>
+                    <a href="#projects" class="btn btn-primary"><i class="fas fa-layer-group"></i><span data-en="View Projects">Lihat Proyek</span></a>
+                    <a id="cv" href="CV_Rhonni_Irama_Noorhuda_ID.pdf" download class="btn btn-download"><i class="fas fa-file-pdf"></i><span data-en="Download CV (EN)">Unduh CV (ID)</span></a>
                 </div>
             </div>
-            <div class="profile-card" aria-label="Foto profil Rhonni Irama Noorhuda">
-                <img src="profile.png" alt="Rhonni Irama Noorhuda" class="profile-pic">
-                <div class="status-card"><strong data-i18n="status_title">Siap berkolaborasi</strong><span data-i18n="status_desc">Flutter &bull; Firebase &bull; IoT</span></div>
+            <div class="profile-card">
+                <img src="profile.png" alt="Rhonni Irama Noorhuda" class="profile-pic" onerror="this.outerHTML='&lt;div class=&quot;profile-pic initials&quot;&gt;RIN&lt;/div&gt;'">
+                <div class="status-card"><strong><span data-en="Open to work">Terbuka untuk peluang kerja</span></strong><span>Bandung, Indonesia</span></div>
             </div>
         </div>
     </header>
-
     <main class="container">
         <div class="section-grid">
-            <div>
-                <section id="about">
-                    <h2 data-i18n="about_title">Tentang Saya</h2>
-                    <p class="about-text" data-i18n="about_desc">Saya adalah seorang pengembang perangkat lunak yang berfokus pada pembuatan aplikasi lintas platform (Mobile & Web) menggunakan <strong>Flutter</strong> dan <strong>Firebase</strong>. Saya memiliki pengalaman kuat dalam merancang arsitektur database, membangun logika bisnis yang efisien, serta mengintegrasikan sistem perangkat lunak dengan infrastruktur perangkat keras IoT.</p>
-                </section>
-                <section id="education">
-                    <h2 data-i18n="edu_title">Pendidikan</h2>
-                    <div class="education-item">
-                        <h3 data-i18n="edu_degree">Sarjana Teknik (S1) Teknik Komputer</h3>
-                        <p class="institution" data-i18n="edu_uni">Universitas Telkom</p>
-                        <p class="description" data-i18n="edu_desc">Berfokus pada integrasi antara rekayasa perangkat lunak dan sistem perangkat keras. Selama masa studi, saya mendalami pengembangan aplikasi mobile dan web, serta mengimplementasikan teknologi Internet of Things (IoT) untuk solusi otomatisasi dunia nyata.</p>
-                    </div>
-                </section>
-            </div>
-            <div>
-                <section id="skills">
-                    <h2 data-i18n="skills_title">Keahlian</h2>
-                    <div class="skills-container">
-                        <div class="skill-icon" data-tooltip="Flutter"><i class="devicon-flutter-plain colored"></i></div>
-                        <div class="skill-icon" data-tooltip="Firebase"><i class="devicon-firebase-plain colored"></i></div>
-                        <div class="skill-icon" data-tooltip="C++ (IoT)"><i class="devicon-cplusplus-plain colored"></i></div>
-                        <div class="skill-icon" data-tooltip="Arduino IDE"><i class="devicon-arduino-plain colored"></i></div>
-                        <div class="skill-icon" data-tooltip="VS Code"><i class="devicon-vscode-plain colored"></i></div>
-                        <div class="skill-icon" data-tooltip="GitHub"><i class="devicon-github-original colored"></i></div>
-                    </div>
-                </section>
-                <section id="projects">
-                    <h2 data-i18n="proj_title">Proyek Saya</h2>
-                    <article class="project-card">
-                        <h3 data-i18n="proj2_title">InventoryPro (Sistem Gudang & Stok)</h3>
-                        <p data-i18n="proj2_desc">Sistem manajemen inventaris berbasis Mobile dan Web yang dirancang khusus untuk mengelola stok bahan makanan restoran. Proyek perangkat lunak ini difokuskan pada implementasi logika bisnis dan perancangan arsitektur database yang solid tanpa ketergantungan pada perangkat keras.</p>
-                        <div class="tech-stack" aria-label="Teknologi proyek"><span>Flutter</span><span>Firebase Firestore</span><span>Firebase Auth</span></div>
-                        <a href="https://github.com/RhonniIramaNoorhuda/InventoryPro" target="_blank" rel="noopener noreferrer" class="project-link" data-i18n="proj2_link">Lihat Repositori GitHub <i class="fas fa-arrow-right"></i></a>
-                    </article>
-                    <article class="project-card">
-                        <h3 data-i18n="proj1_title">Sistem Manajemen Pemesanan Parkir Motor</h3>
-                        <p data-i18n="proj1_desc">Aplikasi mobile terintegrasi IoT untuk otomatisasi reservasi dan akses gerbang parkir di area Landmark Tower Universitas Telkom. Sistem ini memungkinkan kontrol gerbang secara real-time melalui komunikasi antara aplikasi dan mikrokontroler.</p>
-                        <div class="tech-stack" aria-label="Teknologi proyek"><span>Flutter</span><span>NodeMCU ESP8266</span><span>RFID MFRC-522</span><span>Servo SG-90</span></div>
-                        <a href="https://github.com/RhonniIramaNoorhuda/smart_park_tel_u.git" target="_blank" rel="noopener noreferrer" class="project-link" data-i18n="proj1_link">Lihat Repositori GitHub <i class="fas fa-arrow-right"></i></a>
-                    </article>
-                </section>
-            </div>
-        </div>
-        <section id="contact">
-            <h2 data-i18n="contact_title">Kontak & Profil</h2>
+        <div>
+<section id="about"><h2><span data-en="About Me">Tentang Saya</span></h2>
+<p class="about-text"><span data-en="I studied Computer Engineering at Telkom University. During my internship at Tianet Computer, I diagnosed laptop issues and restored devices to working order. In team projects, I designed app workflows for everyday tasks such as booking parking spaces and managing car rentals.">Saya lulusan Teknik Komputer Universitas Telkom. Saat magang di Tianet Computer, saya menangani laptop bermasalah hingga siap digunakan kembali. Dalam proyek tim, saya merancang alur aplikasi untuk kebutuhan sehari-hari, mulai dari reservasi parkir hingga pengelolaan rental mobil.</span></p>
+</section>
+<section id="experience"><h2><span data-en="Internship Experience">Pengalaman Magang</span></h2>
+<h3><span data-en="IT Support Intern">Staf Magang IT Support</span></h3><strong>Tianet Computer · Bandung</strong><br><span data-en="June – August 2024">Juni – Agustus 2024</span><ul><li><span data-en="Diagnosed laptop issues and checked drive health with Hard Disk Sentinel.">Memeriksa gangguan laptop dan kesehatan HDD serta SSD dengan Hard Disk Sentinel.</span></li><li><span data-en="Reinstalled Windows 10 and 11, updated drivers and configured user applications.">Menginstal ulang Windows 10 dan 11, memperbarui driver, dan memasang aplikasi pengguna.</span></li><li><span data-en="Installed RAM and storage drives, replaced thermal paste and tested devices after servicing.">Memasang RAM dan drive penyimpanan, mengganti pasta termal, lalu menguji fungsi perangkat.</span></li></ul>
+</section>
+<section id="education"><h2><span data-en="Education">Pendidikan</span></h2>
+<article class="project-card"><h3><span data-en="Bachelor’s Degree in Computer Engineering">S1 Teknik Komputer</span></h3><p><span data-en="Telkom University">Universitas Telkom</span><br><span data-en="August 2021 – January 2026 · GPA 3.10">Agustus 2021 – Januari 2026 · IPK 3,10</span></p><div class="tech-stack"></div></article>
+
+</section>
+<section id="languages"><h2><span data-en="Languages">Bahasa</span></h2>
+<p><span data-en="Indonesian · Native">Bahasa Indonesia · Bahasa ibu</span></p><p class="about-text"><span data-en="English · Upper-intermediate reading and writing, intermediate listening and speaking.">Bahasa Inggris · Menengah atas untuk membaca dan menulis, menengah untuk menyimak dan berbicara.</span></p>
+</section>
+</div><div> <section id="skills"><h2><span data-en="Skills">Keahlian</span></h2>
+<div class="skills-container"><div class="skill-icon"><i class="fas fa-laptop"></i><div><span data-en="IT Support">IT Support</span><small><span data-en="Windows, laptop diagnostics, hardware maintenance">Windows, diagnosis laptop, perawatan perangkat</span></small></div></div><div class="skill-icon"><i class="fas fa-code"></i><div><span data-en="Development">Pengembangan</span><small><span data-en="Flutter, Dart, Firebase, GitHub">Flutter, Dart, Firebase, GitHub</span></small></div></div><div class="skill-icon"><i class="fas fa-file-lines"></i><div><span data-en="Productivity">Perkantoran</span><small><span data-en="Word, Excel, PowerPoint, Google Docs, Sheets">Word, Excel, PowerPoint, Google Docs, Sheets</span></small></div></div><div class="skill-icon"><i class="fas fa-pen-ruler"></i><div><span data-en="Design">Desain</span><small><span data-en="Figma, Canva">Figma, Canva</span></small></div></div></div>
+</section>
+<section id="projects"><h2><span data-en="My Projects">Proyek Saya</span></h2>
+<article class="project-card"><h3><span data-en="MS HUB · Car Rental">MS HUB · Rental Mobil</span></h3><p><span data-en="On this three-month client project, I built screens for drivers to receive bookings and managers to track checkouts, driver’s licenses and vehicle registration deadlines. I worked with the backend developer to connect the screens to server data.">Dalam proyek klien selama tiga bulan, saya mengembangkan tampilan untuk pengemudi yang menerima pesanan dan manajemen yang memantau status check-out serta masa berlaku SIM dan STNK. Saya menghubungkan antarmuka dengan layanan backend bersama rekan tim.</span></p><div class="tech-stack"><span>Flutter</span><span>Dart</span><span>Front-end</span></div></article>
+<article class="project-card"><h3><span data-en="Motorcycle Parking Reservations">Reservasi Parkir Sepeda Motor</span></h3><p><span data-en="For my capstone at Telkom University Landmark Tower, I designed the booking flow and developed the app with Flutter and Firebase. My team and I tested the full process from booking a space to opening the gate.">Untuk tugas akhir di Telkom University Landmark Tower, saya merancang alur reservasi dan mengembangkan aplikasi dengan Flutter dan Firebase. Bersama tim, saya menguji proses dari pemesanan hingga gerbang parkir terbuka.</span></p><div class="tech-stack"><span>Flutter</span><span>Firebase</span><span>ESP8266</span><span>RFID</span></div><a class="project-link" href="https://github.com/RhonniIramaNoorhuda/smart_park_tel_u" target="_blank" rel="noopener noreferrer">GitHub ↗</a></article>
+<article class="project-card"><h3><span data-en="InventoryPro · Restaurant Inventory">InventoryPro · Stok Restoran</span></h3><p><span data-en="A web and mobile app for tracking restaurant ingredients. Firestore stores stock records and Firebase Authentication manages user access.">Aplikasi web dan seluler untuk mengelola persediaan bahan makanan restoran. Data stok tersimpan di Firestore dan akses pengguna dikelola melalui Firebase Authentication.</span></p><div class="tech-stack"><span>Flutter</span><span>Firestore</span><span>Firebase Auth</span></div><a class="project-link" href="https://github.com/RhonniIramaNoorhuda/InventoryPro" target="_blank" rel="noopener noreferrer">GitHub ↗</a></article>
+
+</section>
+</div></div>        <section id="contact">
+            <h2 data-en="Contact & Profiles">Kontak & Profil</h2>
             <div class="contact-list">
                 <p><i class="fas fa-envelope"></i><span class="contact-label">Email</span><span class="colon">:</span><a href="mailto:rhonniirama6@gmail.com">rhonniirama6@gmail.com</a></p>
                 <p><i class="fab fa-github"></i><span class="contact-label">GitHub</span><span class="colon">:</span><a href="https://github.com/RhonniIramaNoorhuda" target="_blank" rel="noopener noreferrer">github.com/RhonniIramaNoorhuda</a></p>
@@ -343,103 +361,60 @@
         </section>
     </main>
 
-    <footer><p>&copy; 2026 Rhonni Irama Noorhuda. Built with clean HTML, CSS, and JavaScript.</p></footer>
-
+    <footer>© 2026 Rhonni Irama Noorhuda</footer>
     <script>
-        const toggleBtn = document.getElementById('themeToggle');
-        const toggleIcon = toggleBtn.querySelector('i');
-        const bodyElement = document.body;
-        const currentTheme = localStorage.getItem('theme');
-        if (currentTheme === 'dark') {
-            bodyElement.classList.add('dark-mode');
-            toggleIcon.classList.replace('fa-moon', 'fa-sun');
-        }
-        toggleBtn.addEventListener('click', () => {
-            bodyElement.classList.toggle('dark-mode');
-            if (bodyElement.classList.contains('dark-mode')) {
-                localStorage.setItem('theme', 'dark');
-                toggleIcon.classList.replace('fa-moon', 'fa-sun');
-            } else {
-                localStorage.setItem('theme', 'light');
-                toggleIcon.classList.replace('fa-sun', 'fa-moon');
+    const byId = id => document.getElementById(id);
+    const language = byId('langToggle'), theme = byId('themeToggle');
+    const menu = byId('menu'), links = byId('links');
+    function read(key) { try { return localStorage.getItem(key); } catch { return null; } }
+    function save(key, value) { try { localStorage.setItem(key, value); } catch {} }
+    const copy = Array.from(document.querySelectorAll('[data-en]'), el => [el, el.textContent]);
+    function setLanguage(en) {
+        document.documentElement.lang = en ? 'en' : 'id';
+        document.title = (en ? 'Portfolio' : 'Portofolio') + ' | Rhonni Irama Noorhuda';
+        copy.forEach(([el, id]) => el.textContent = en ? el.dataset.en : id);
+        byId('cv').href = 'CV_Rhonni_Irama_Noorhuda_' + (en ? 'EN' : 'ID') + '.pdf';
+        language.textContent = en ? 'ID' : 'EN';
+        language.setAttribute('aria-label', en ? 'Switch to Indonesian' : 'Ganti ke bahasa Inggris');
+        theme.setAttribute('aria-label', en ? 'Dark mode' : 'Mode gelap');
+        document.querySelector('nav').setAttribute('aria-label', en ? 'Main navigation' : 'Navigasi utama');
+    }
+    function setTheme(dark) {
+        document.body.classList.toggle('dark-mode', dark);
+        theme.textContent = dark ? '☀' : '☾';
+        theme.setAttribute('aria-pressed', String(dark));
+    }
+    setLanguage(read('language') === 'en');
+    setTheme(read('theme') === 'dark');
+    language.onclick = () => {
+        setLanguage(document.documentElement.lang !== 'en');
+        save('language', document.documentElement.lang);
+    };
+    theme.onclick = () => {
+        setTheme(!document.body.classList.contains('dark-mode'));
+        save('theme', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+    };
+    function showMenu(open) {
+        links.classList.toggle('open', open);
+        menu.setAttribute('aria-expanded', String(open));
+        menu.textContent = open ? '×' : '☰';
+    }
+    document.addEventListener('click', e => showMenu(e.target === menu && !links.classList.contains('open')));
+    document.addEventListener('keydown', e => {
+        if (e.key === 'Escape' && links.classList.contains('open')) { showMenu(false); menu.focus(); }
+    });
+    if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(entries => {
+            for (const entry of entries) if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                observer.unobserve(entry.target);
             }
         });
-
-        const langToggleBtn = document.getElementById('langToggle');
-        const translations = {
-            id: {
-                nav_about: "Tentang", nav_education: "Pendidikan", nav_skills: "Keahlian", nav_projects: "Proyek", nav_contact: "Kontak",
-                hero_badge: "Mobile, Web & IoT Developer", header_subtitle: "S1 Teknik Komputer | Mobile & Web Developer", view_projects: "<i class='fas fa-layer-group'></i> Lihat Proyek", status_title: "Siap berkolaborasi", status_desc: "Flutter &bull; Firebase &bull; IoT",
-                about_title: "Tentang Saya", about_desc: "Saya adalah seorang pengembang perangkat lunak yang berfokus pada pembuatan aplikasi lintas platform (Mobile & Web) menggunakan <strong>Flutter</strong> dan <strong>Firebase</strong>. Saya memiliki pengalaman kuat dalam merancang arsitektur database, membangun logika bisnis yang efisien, serta mengintegrasikan sistem perangkat lunak dengan infrastruktur perangkat keras IoT.", download_cv: "<i class='fas fa-file-pdf'></i> Download CV",
-                edu_title: "Pendidikan", edu_degree: "Sarjana Teknik (S1) Teknik Komputer", edu_uni: "Universitas Telkom", edu_desc: "Berfokus pada integrasi antara rekayasa perangkat lunak dan sistem perangkat keras. Selama masa studi, saya mendalami pengembangan aplikasi mobile dan web, serta mengimplementasikan teknologi Internet of Things (IoT) untuk solusi otomatisasi dunia nyata.",
-                skills_title: "Keahlian", proj_title: "Proyek Saya", 
-                proj2_title: "InventoryPro (Sistem Gudang & Stok)", proj2_desc: "Sistem manajemen inventaris berbasis Mobile dan Web yang dirancang khusus untuk mengelola stok bahan makanan restoran. Proyek perangkat lunak ini difokuskan pada implementasi logika bisnis dan perancangan arsitektur database yang solid tanpa ketergantungan pada perangkat keras.", proj2_link: "Lihat Repositori GitHub <i class='fas fa-arrow-right'></i>",
-                proj1_title: "Sistem Manajemen Pemesanan Parkir Motor", proj1_desc: "Aplikasi mobile terintegrasi IoT untuk otomatisasi reservasi dan akses gerbang parkir di area Landmark Tower Universitas Telkom. Sistem ini memungkinkan kontrol gerbang secara real-time melalui komunikasi antara aplikasi dan mikrokontroler.", proj1_link: "Lihat Repositori GitHub <i class='fas fa-arrow-right'></i>", 
-                contact_title: "Kontak & Profil"
-            },
-            en: {
-                nav_about: "About", nav_education: "Education", nav_skills: "Skills", nav_projects: "Projects", nav_contact: "Contact",
-                hero_badge: "Mobile, Web & IoT Developer", header_subtitle: "Bachelor's Degree in Computer Engineering | Mobile & Web Developer", view_projects: "<i class='fas fa-layer-group'></i> View Projects", status_title: "Available for Collaboration", status_desc: "Flutter &bull; Firebase &bull; IoT",
-                about_title: "About Me", about_desc: "I am a software developer who focuses on building cross-platform applications (Mobile & Web) using <strong>Flutter</strong> and <strong>Firebase</strong>. I have strong experience in designing database architectures, building efficient business logic, and integrating software systems with IoT hardware infrastructure.", download_cv: "<i class='fas fa-file-pdf'></i> Download CV",
-                edu_title: "Education", edu_degree: "Bachelor's Degree in Computer Engineering", edu_uni: "Telkom University", edu_desc: "Focused on the integration of software engineering and hardware systems. During my studies, I explored mobile and web application development and implemented Internet of Things (IoT) technologies for real-world automation solutions.",
-                skills_title: "Skills", proj_title: "My Projects", 
-                proj2_title: "InventoryPro (Warehouse & Stock System)", proj2_desc: "A Mobile and Web-based inventory management system designed specifically for managing restaurant food stocks. This software project focuses on implementing business logic and designing a solid database architecture without hardware dependencies.", proj2_link: "View GitHub Repository <i class='fas fa-arrow-right'></i>",
-                proj1_title: "Motorcycle Parking Booking Management System", proj1_desc: "An IoT-integrated mobile application for automated reservations and parking gate access in the Landmark Tower area of Telkom University. This system enables real-time gate control through communication between the application and microcontrollers.", proj1_link: "View GitHub Repository <i class='fas fa-arrow-right'></i>", 
-                contact_title: "Contact & Profile"
-            }
-        };
-        let currentLang = localStorage.getItem('language') || 'id';
-        function updateLanguage(lang) {
-            document.querySelectorAll('[data-i18n]').forEach(element => {
-                const key = element.getAttribute('data-i18n');
-                if (translations[lang][key]) element.innerHTML = translations[lang][key];
-            });
-            langToggleBtn.textContent = lang === 'id' ? 'EN' : 'ID';
-            document.documentElement.lang = lang;
-        }
-        updateLanguage(currentLang);
-        if (window.location.hash) {
-            history.replaceState(null, '', window.location.pathname);
-        }
-
-        const revealTargets = document.querySelectorAll('.hero, section, .skill-icon, .project-card, .contact-list p');
-        revealTargets.forEach((element, index) => {
-            element.classList.add('reveal');
-            element.style.setProperty('--delay', `${Math.min(index * 0.04, 0.24)}s`);
+        document.querySelectorAll('section').forEach(el => {
+            el.classList.add('reveal');
+            observer.observe(el);
         });
-
-        if ('IntersectionObserver' in window) {
-            const revealObserver = new IntersectionObserver(entries => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.add('visible');
-                        revealObserver.unobserve(entry.target);
-                    }
-                });
-            }, { threshold: 0.16, rootMargin: '0px 0px -40px 0px' });
-
-            revealTargets.forEach(element => revealObserver.observe(element));
-        } else {
-            revealTargets.forEach(element => element.classList.add('visible'));
-        }
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', event => {
-                const targetId = anchor.getAttribute('href');
-                if (targetId.length <= 1) return;
-
-                const targetElement = document.querySelector(targetId);
-                if (!targetElement) return;
-
-                event.preventDefault();
-                targetElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                history.replaceState(null, '', window.location.pathname);
-            });
-        });
-        langToggleBtn.addEventListener('click', () => {
-            currentLang = currentLang === 'id' ? 'en' : 'id';
-            localStorage.setItem('language', currentLang);
-            updateLanguage(currentLang);
-        });
+    }
     </script>
 </body>
 </html>
